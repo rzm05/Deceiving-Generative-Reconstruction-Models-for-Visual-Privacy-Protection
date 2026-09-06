@@ -10,19 +10,16 @@ The repository provides the code, prompts, images, datasets, and analysis files 
 
 The implementation code and the prompts used for the experiments are provided in the following file:
 
-- **GPT-5.5 Perturbation Mask + Prompt:**  
-  [IMETA GPT 5.5 Perturbation Mask + Prompt](https://github.com/rzm05/Deceiving-Generative-Reconstruction-Models-for-Visual-Privacy-Protection/blob/main/IMETA%20GPT%205.5%20Perturbation%20Mask%20%2B%20Prompt)
-
-This file contains the code used to generate the perturbations as well as the prompts provided to the generative reconstruction model.
-
+- **GPT-5.5 Perturbation Mask + Prompt:**  This file contains the code used to generate the perturbations as well as the prompts provided to the generative reconstruction model.
+Link: https://colab.research.google.com/drive/1BR9kPOj1d0xsi1-X7g_2UAaxDIKS_FkJ?usp=sharing
 ### Image Data
 
 The following supplementary image sets are provided:
 
-- **Reconstructed Images:** [LINK1]
-- **Perturbed Inpainted Mask Images:** [LINK2]
-- **Perturbed Black Mask Images:** [LINK3]
-- **Initial Images and Masks:** [LINK4]
+- **Reconstructed Images:** https://drive.google.com/drive/folders/12V7w8_bKf1xSXfkGhZ-At-d6YelIhrkc?usp=drive_link
+- **Perturbed Inpainted Mask Images:** https://drive.google.com/drive/folders/12XFsS3Jomy0_yIkvM5yMGR_l20wWTexS?usp=drive_link
+- **Perturbed Black Mask Images:** https://drive.google.com/drive/folders/1aSr_yXC_4NSPBbAJR-ApQc_VkzuyWU4v?usp=drive_link
+- **Initial Images and Masks:** https://drive.google.com/drive/folders/1mADgDBC84w4HfMInwHr_ljaOCibV5P5e?usp=sharing
 
 These image sets correspond to the different stages of the experimental pipeline, including the original masked images, perturbed masks, and reconstructed outputs.
 
